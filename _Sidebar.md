@@ -1,8 +1,8 @@
-* [Home](https://github.com/1888DCT/ICT158/wiki/)
+> [Home](https://github.com/1888DCT/ICT158/wiki/)
 
 ***
 
-  * [Documentation Environement](https://github.com/1888DCT/ICT158/wiki/Documentation-Environement)
+   * [Documentation Environement](https://github.com/1888DCT/ICT158/wiki/Documentation-Environement)
     * [Point de départ](https://github.com/1888DCT/ICT158/wiki/Documentation-Environement---Point-de-d%C3%A9part)
     * [Partie 1](https://github.com/1888DCT/ICT158/wiki/Documentation-Environement-Partie-1)
     * [Partie 2](https://github.com/1888DCT/ICT158/wiki/Documentation-Environement-Partie-2)
