@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Matériel Client
 
 Les clients sont équipés de trois types de machines :
@@ -75,3 +76,10 @@ Hormis les logiciels Windows quelques logiciels et services sont installés.
 | Masque de sous-réseau | 255.255.255.0 (/24) |
 | Passerelle par défaut | 10.1.1.1            |
 | Serveur DHCP          | 10.1.1.20           |
+=======
+## Users existants
+## Appartenance aux groupes
+## Script logon
+## Profils Itinérants
+## Dossier personnel
+>>>>>>> aa24fb010d2bcf3edca8b4ad9a8c98efd69337b1
