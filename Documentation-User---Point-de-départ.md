@@ -9,5 +9,8 @@ Voici l'arborescence de l'active directory
 Dans chaque UO ce trouve un groupe et un utilisateur.
 
 ## Script logon
+Sur le serveur il y a un logon script par Groupe/Secteur de l'entreprise, tous rédigé en Virtual Basic
+
+
 ## Profils Itinérants
 ## Dossier personnel
