@@ -1,6 +1,15 @@
 # Hardware
 
-Le serveur est une machine virtuelle qui tourne sous VMWare 16 Pro.
+Les spécifications du serveur sont des milieu de gamme, car non définit de base.
+
+**Chipset** - Intel 5000P Chipset
+**Memory** -  2GB PC2-5300 Fully Buffered DIMMs (DDR2-667)
+**Network Controller** - Embedded Dual NC373i Multifunction Gigabit Network Adapters with TCP/IP Offload Engine, including support for Accelerated iSCSI through an optional ProLiant Essentials Licensing Kit
+**Storage Controller** - Smart Array P400 Controller with 256MB cache (RAID 0/1/5)
+**Storage Capacity** - Internal 4.0TB (8 x 500GB SATA SFF)
+**Graphics** - Integrated ATI ES1000 1280 x 1024 x 16 M color (32MB video standard)
+
+https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c00712808
 
 # OS
 
