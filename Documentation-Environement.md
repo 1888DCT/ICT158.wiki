@@ -1,5 +1,6 @@
 La documentation de l'environnement se fera en 4 parties : 
 * Point de départ
+
 Le point de départ sera une documentation la plus complète possible de l'infrastructure de base qui nous a été fournie.
 
 * Partie 1
