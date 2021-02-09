@@ -19,8 +19,7 @@ Il n'y a aucune réservation d'adresse en particulier.
 
 
 # Déploiement auto *.wim
-Ce sujet ne sera pas abordé dans la partie **Point de départ**, étant donnée que ce sont des Machines virtuelles qui ont été fournie pour l'occasion.
-
+Tout le matériel nécessaire pour déployer une image WIM est disponible sur le serveur
 
 # Imprimantes
 
