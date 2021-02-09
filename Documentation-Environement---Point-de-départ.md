@@ -1,10 +1,26 @@
 # Nom de domaine
 
+Le nom de domaine est **_Scuolapro.local_** comme illustré sur l'image suivante : 
+![DNS - Nom de domaine](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/DNS.PNG)
+
 # Configuration IP
+
+La configuration IP du serveur est **_10.1.1.20_**.
+
+![Configuration IP - IP du Serveur](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/ConfIPSRV.PNG)
 
 # Réseau
 
+La configuration du réseau IP de l'infrastructure se fait à l'aide du DHCP.
+Le DHCP contient une plage d'adressage IP : **10.1.1.40 à 10.1.1.199**.
+Il n'y a aucune réservation d'adresse en particulier.
+
+![DHCP - Configuration réseau de l'infrastructure](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/DHCP.PNG)
+
+
 # Déploiement auto *.wim
+Ce sujet ne sera pas abordé dans la partie **Point de départ**, étant donnée que ce sont des Machines virtuelles qui ont été fournie pour l'occasion.
+
 
 # Imprimantes
 
