@@ -20,3 +20,5 @@ Actions du script logon:
 
 Tous les profils itinérants sont crée dans le partage \\\ICT158-SRV03-1\Profils$
 ## Dossier personnel
+
+Tous les dossiers personnels des utilisateurs sont créer dans le partage \\\ICT158-SRV03-1\Utilisateurs$ avec la lettre U: attribuée
