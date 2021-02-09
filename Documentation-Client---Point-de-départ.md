@@ -67,11 +67,11 @@ Hormis les logiciels Windows quelques logiciels et services sont installés.
 
 ## Configuration réseau des clients
 
-|                       |                     |
-| --------------------- | ------------------- |
-| Suffixe DNS           | scuolapro.local     |
-| DHCP activé           | Oui                 |
-| Adresse IPV4          | Définie par DHCP    |
-| Masque de sous-réseau | 255.255.255.0 (/24) |
-| Passerelle par défaut | 10.1.1.1            |
-| Serveur DHCP          | 10.1.1.20           |
+|                       |                       |
+| --------------------- | --------------------- |
+| Suffixe DNS           | scuolapro.local       |
+| DHCP activé           | Oui                   |
+| Adresse IPV4          | 10.1.1.40 - 199 (DHCP)|
+| Masque de sous-réseau | 255.255.255.0 (/24)   |
+| Passerelle par défaut | 10.1.1.1              |
+| Serveur DHCP          | 10.1.1.20             |
