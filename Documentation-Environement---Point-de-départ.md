@@ -20,7 +20,7 @@ Il n'y a aucune réservation d'adresse en particulier.
 
 # Déploiement auto *.wim
 Tout le matériel nécessaire pour déployer une image WIM est disponible sur le serveur
-
+![](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/vim.PNG)
 # Imprimantes
 
 Plusieurs imprimantes se trouvent sur le site et sont configurées sur le serveur.
