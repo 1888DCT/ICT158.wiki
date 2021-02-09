@@ -9,7 +9,14 @@ Voici l'arborescence de l'active directory
 Dans chaque UO ce trouve un groupe et un utilisateur.
 
 ## Script logon
-Sur le serveur il y a un logon script par Groupe/Secteur de l'entreprise, tous rédigé en Virtual Basic
+Sur le serveur il y a un logon script par Groupe/Secteur de l'entreprise, tous rédigé en Virtual Basic.
+Tous les scriptes sont identiques.
+En résumé, les scripts configures la session d'un utilisateur lors de sa connexion.
+Actions du script logon:
+* Map le drive E: avec \\ICT158-SRV03-1\Services\[nom du service]
+* Installe l'imprimante \\ICT158-SRV03-1\HP_[Nom du service] en tant qu'imprimante par défaut
+
+
 
 
 ## Profils Itinérants
