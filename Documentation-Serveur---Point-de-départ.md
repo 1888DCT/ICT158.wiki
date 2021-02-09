@@ -16,6 +16,10 @@ Le DHCP contient une plage d'adressage IP : **10.1.1.40 à 10.1.1.199**.
 
 ![DHCP - Configuration réseau de l'infrastructure](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/DHCP.PNG)
 
+Le DHCP contient une configuration étendue, que voici : 
+
+![DHCP - Option étendues](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/DHCP_OptionEtendue.PNG)
+
 ## AD
 
 L'AD (Scuolapro.local) contient l'ensemble des machines, des serveurs ainsi que des utilisateurs et des groupes de sécurité. Ci dessous un aperçu du panneau visible dans l'AD, avec les différentes **Unités d'organisations** qui se partagent en départments distincts. Chaque départements contient le groupe de sécurité en accord ainsi que les utilisateurs qui font partie de ces mêmes départements.
