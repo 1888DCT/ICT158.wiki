@@ -13,7 +13,6 @@ L'OS du serveur est un **_Microsoft Windows Server 2003 STD SP2_**.
 ## DHCP
 
 Le DHCP contient une plage d'adressage IP : **10.1.1.40 à 10.1.1.199**.
-Il n'y a aucune réservation d'adresse en particulier.
 
 ![DHCP - Configuration réseau de l'infrastructure](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/DHCP.PNG)
 
