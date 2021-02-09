@@ -44,3 +44,19 @@ Administrateurs : CT
 ## Dossiers Service
 
 Il y a aussi un dossier pour chaque service de l'entreprise, dans le partage `\\\ICT158-SRV03-1\Services`
+Chaque sous-dossiers du dossier Service représente un des secteur de l'entreprise
+
+### Autorisation de partage
+Admins du domaine : CT
+
+Utilisa. du domaine : M
+
+### Autorisation NTFS
+Chaque sous-dossier porte une autorisation NTFS pour le service équivalent. 
+
+Exemple:
+
+Dossier : Service/IT
+Le groupe IT à le droit de modification, mais aucun autre groupes l'a (outre administrateur)
+
+***
