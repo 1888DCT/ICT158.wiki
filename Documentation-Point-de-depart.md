@@ -135,3 +135,39 @@ L'OS du serveur est un **_Microsoft Windows Server 2003 STD SP2_**.
 
 ![OS - OS du serveur](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/OSSRV.PNG)
 
+## Profils Itinérants
+Tous les profils itinérants sont crée dans le partage `\\\ICT158-SRV03-1\Profils$`
+
+### Autorisation de partage
+Admins du domaine : CT
+
+Utilisa. du domaine : M
+
+### Autorisation NTFS
+Administrateurs : CT
+
+Utilisa. du domaine : M
+***
+## Dossier personnel
+Tous les dossiers personnels des utilisateurs sont créer dans le partage `\\\ICT158-SRV03-1\Utilisateurs$ `avec la lettre U: attribuée
+
+### Autorisation de partage
+Admins du domaine : CT
+
+Utilisa. du domaine : M
+
+### Autorisation NTFS
+Administrateurs : CT
+***
+## Dossiers Service
+
+Il y a aussi un dossier pour chaque service de l'entreprise, dans le partage `\\\ICT158-SRV03-1\Services`
+Chaque sous-dossiers du dossier Service représente un des secteur de l'entreprise
+
+### Autorisation de partage
+Admins du domaine : CT
+
+Utilisa. du domaine : M
+
+### Autorisation NTFS
+Chaque sous-dossier porte une autorisation NTFS pour le service équivalent. 
