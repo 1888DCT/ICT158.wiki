@@ -1,19 +1,12 @@
 Documentation complète et structurée pour le cours ICT-158 réalisée par: 
 
-**[Damien C.](https://github.com/1888DCT)** et **[Alessandro Rossi](https://github.com/Havachi)** et **[Louis Richard](https://github.com/LouisRichard)**
+> **[Damien C.](https://github.com/1888DCT)** et **[Alessandro R.](https://github.com/Havachi)** et **[Louis R.](https://github.com/LouisRichard)**
 
-La documentation sera découpée en plusieurs partie, premièrement une partie serveur et une partie client.
+La documentation à été remaniée suite à un grande review de la dernière version.
 
-Damien C. s'occupe du coté serveur.
+C'est pour cela que nous vous fourniront uniquement un lien vers le point de départ
 
-Alessandro Rossi s'occupe du coté client.
-
-Louis Richard s'occupe principalement du lien entre les machines.
-
-L'écriture de la documentation aura pour but de retracer notre chemin, le point de départ et le point final.
-
-
-
+> [Lien vers la documentation initiale](https://github.com/1888DCT/ICT158/wiki/Documentation-Point-de-depart)
 
 
 
