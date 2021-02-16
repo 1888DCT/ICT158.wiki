@@ -29,3 +29,7 @@ Voici un diagramme qui schématise les imprimantes qui sont connectées au rése
 ![Diagramme printer](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/DiagrammeImprimantes.png)
 
 # Client / User
+Voici un flowchart du fonctionnement des scripts logon écrit en Virtual Basic :
+
+![ICT158/Img - WIKI/ScriptLogon.png](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/ScriptLogon.png)
+
