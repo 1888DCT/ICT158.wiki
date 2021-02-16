@@ -25,7 +25,7 @@ Tout le matériel nécessaire pour déployer une image WIM est disponible sur le
 
 Plusieurs imprimantes se trouvent sur le site et sont configurées sur le serveur.
 En voici la liste : 
-| Marque | Modèle               | Nom          | HP         |
+| Marque | Modèle               | Nom          | IP         |
 | ------ | -------------------- | ------------ | ---------- |
 | HP     | LaserJet 4250 PCL 5e | HP_Back      | 10.1.1.206 |
 | HP     | LaserJet 4250 PCL 5e | HP_Compta    | 10.1.1.201 |
