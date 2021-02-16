@@ -111,3 +111,27 @@ Hormis les logiciels Windows quelques logiciels et services sont installés.
 | Passerelle par défaut | 10.1.1.1              |
 | Serveur DHCP          | 10.1.1.20             |
 
+# Hardware serveur
+
+Les spécifications du serveur sont des milieu de gamme, car non définit de base.
+
+**Chipset** - Intel 5000P Chipset
+
+**Memory** -  2GB PC2-5300 Fully Buffered DIMMs (DDR2-667)
+
+**Network Controller** - Embedded Dual NC373i Multifunction Gigabit Network Adapters with TCP/IP Offload Engine, including support for Accelerated iSCSI through an optional ProLiant Essentials Licensing Kit
+
+**Storage Controller** - Smart Array P400 Controller with 256MB cache (RAID 0/1/5)
+
+**Storage Capacity** - Internal 4.0TB (8 x 500GB SATA SFF)
+
+**Graphics** - Integrated ATI ES1000 1280 x 1024 x 16 M color (32MB video standard)
+
+https://support.hpe.com/hpesc/public/docDisplay?docId=emr_na-c00712808
+
+# OS serveur
+
+L'OS du serveur est un **_Microsoft Windows Server 2003 STD SP2_**.
+
+![OS - OS du serveur](https://github.com/1888DCT/ICT158/blob/main/Img%20-%20WIKI/OSSRV.PNG)
+
