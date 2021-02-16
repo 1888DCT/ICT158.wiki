@@ -9,6 +9,3 @@ C'est pour cela que nous vous fourniront uniquement un lien vers le point de dé
 > [Lien vers la documentation initiale](https://github.com/1888DCT/ICT158/wiki/Documentation-Point-de-depart)
 
 Les anciennes pages que nous avons réalisée dans le passé sont toujours disponible sur le wiki
-
-
-
